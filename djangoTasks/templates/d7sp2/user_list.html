@@ -1,0 +1,22 @@
+<h2>Users</h2>
+
+<a href="create/">Create User</a><br><br>
+
+<table border="1">
+<tr>
+    <th>Username</th>
+    <th>Email</th>
+    <th>Actions</th>
+</tr>
+
+{% for user in users %}
+<tr>
+    <td>{{ user.username }}</td>
+    <td>{{ user.email }}</td>
+    <td>
+        <a href="update/{{ user.id }}/">Edit</a>
+        <a href="delete/{{ user.id }}/">Delete</a>
+    </td>
+</tr>
+{% endfor %}
+</table>

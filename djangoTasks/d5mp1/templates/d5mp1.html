@@ -1,0 +1,15 @@
+
+
+    <h1>Product API with Filters, Ordering & Pagination</h1>
+
+    <h2>API Links (Click to View Results)</h2>
+
+    <ul>
+          <li><a href="{% url 'product-list' %}">All Products</a></li>
+        <li><a href="{% url 'product-list' %}?search=Electronics">Search: Electronics</a></li>
+        <li><a href="{% url 'product-list' %}?ordering=price">Order by Price</a></li>
+        <li><a href="{% url 'product-list' %}?ordering=-price">Order by Price Desc</a></li>
+        <li><a href="{% url 'product-list' %}?page=2">Page 2</a></li>
+       
+    </ul>
+

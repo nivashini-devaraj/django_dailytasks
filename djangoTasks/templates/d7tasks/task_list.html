@@ -1,0 +1,11 @@
+<h2>My Tasks</h2>
+<a href="{% url 'task-create' %}">Create Task</a>
+<ul>
+    {% for task in object_list %}
+        <li>
+            <a href="{% url 'task-detail' task.pk %}">
+                {{ task.title }}
+            </a>
+        </li>
+    {% endfor %}
+</ul>

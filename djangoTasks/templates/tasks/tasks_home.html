@@ -1,0 +1,21 @@
+<h1>Mini Project 2 - Task Management API</h1>
+
+<a href="{% url 'task-list-create' %}">
+    <button>Add / View Tasks (API)</button>
+</a>
+
+<a href="{% url 'task-list-create' %}">
+    <button>View All Tasks</button>
+</a>
+
+<br><br>
+
+<a href="{% url 'task-list-create' %}?status=Pending">
+    <button>View Pending Tasks</button>
+</a>
+
+<br><br>
+
+<a href="{% url 'task-list-create' %}?status=Completed">
+    <button>View Completed Tasks</button>
+</a>

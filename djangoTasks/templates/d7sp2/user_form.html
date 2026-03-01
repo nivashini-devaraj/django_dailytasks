@@ -1,0 +1,16 @@
+<h2>{% if user_obj %}Update{% else %}Create{% endif %} User</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    Username:<br>
+    <input type="text" name="username" value="{{ user_obj.username|default:'' }}"><br><br>
+
+    Email:<br>
+    <input type="email" name="email" value="{{ user_obj.email|default:'' }}"><br><br>
+
+    Password:<br>
+    <input type="password" name="password"><br><br>
+
+    <button type="submit">Save</button>
+</form>

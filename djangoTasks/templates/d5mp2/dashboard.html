@@ -1,0 +1,38 @@
+
+
+<h1>D5MP2 - Movie API Dashboard</h1>
+
+<h2>Movie Table (Default Sorting: Rating DESC, Release ASC)</h2>
+
+<table border="">
+    <tr>
+        <th>Title</th>
+        <th>Genre</th>
+        <th>Release Date</th>
+        <th>Rating</th>
+    </tr>
+
+    {% for movie in movies %}
+    <tr>
+        <td>{{ movie.title }}</td>
+        <td>{{ movie.genre }}</td>
+        <td>{{ movie.release_date }}</td>
+        <td>{{ movie.rating }}</td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="4">No Movies Found</td>
+    </tr>
+    {% endfor %}
+</table>
+
+<h2>API Test Links</h2>
+
+<ul>
+    <li><a href="/d5mp2/api/movies/">All Movies (API)</a></li>
+    <li><a href="/d5mp2/api/movies/?genre=action">Filter: Genre = Action</a></li>
+    <li><a href="/d5mp2/api/movies/?rating_min=8&rating_max=9">Filter: Rating 8–9</a></li>
+    <li><a href="/d5mp2/api/movies/?ordering=release_date,rating">Sort: Release Date + Rating</a></li>
+    <li><a href="/d5mp2/api/movies/?limit=5&offset=5">Pagination: Limit 5 Offset 5</a></li>
+</ul>
+

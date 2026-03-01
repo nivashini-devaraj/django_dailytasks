@@ -1,0 +1,16 @@
+<h2>{% if post %}Update{% else %}Create{% endif %} Blog Post</h2>
+
+<form method="post">
+    {% csrf_token %}
+
+    Title:<br>
+    <input type="text" name="title" value="{{ post.title|default:'' }}"><br><br>
+
+    Content:<br>
+    <textarea name="content">{{ post.content|default:'' }}</textarea><br><br>
+
+    Author:<br>
+    <input type="text" name="author" value="{{ post.author|default:'' }}"><br><br>
+
+    <button type="submit">Save</button>
+</form>

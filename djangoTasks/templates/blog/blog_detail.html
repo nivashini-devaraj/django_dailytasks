@@ -1,0 +1,28 @@
+<h1>{{ post.title }}</h1>
+
+<p>{{ post.content }}</p>
+
+<hr>
+
+<h3>Comments</h3>
+
+{% if comments %}
+    {% for comment in comments %}
+        <p>• {{ comment.comment_text }}</p>
+    {% endfor %}
+{% else %}
+    <p>No comments yet.</p>
+{% endif %}
+
+<hr>
+
+<h3>Add Comment</h3>
+
+<form method="POST">
+    {% csrf_token %}
+    <textarea name="comment_text" placeholder="Write comment..." required></textarea><br><br>
+    <button type="submit">Add Comment</button>
+</form>
+
+<br>
+<a href="{% url 'blog-home' %}">Back</a>
